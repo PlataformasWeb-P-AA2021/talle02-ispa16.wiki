@@ -19,4 +19,3 @@ En este tipo de servicios en la nube el proveedor ofrece acceso a un entorno bas
 ### Infrastructure as a Service (IaaS)
 Un proveedor de servicios proporciona el software y las aplicaciones a través de Internet. Los usuarios se suscriben al software y acceden a él a través de la web o las APIs del proveedor.
 
-### Un usuario estándar normalmente utilizará solo SAAS.
