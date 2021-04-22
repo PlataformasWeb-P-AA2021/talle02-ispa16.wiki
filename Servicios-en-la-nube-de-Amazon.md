@@ -2,6 +2,7 @@
 Amazon Web Services es un proveedor de servicios en la nube, nos permite disponer de almacenamiento, recursos de computación, aplicaciones móviles, bases de datos y un largo etcétera en modalidad de cloud computing.
 
 ![](https://www.masip.es/wp-content/uploads/2020/08/aws-logo.png)
+
 Si se necesita cualquiera de esos recursos,  se puede contratar con Amazon Web Services para conseguir esa capacidad sin tener que hacer una inversión en infraestructura.
 
 Es decir, se pagará una suscripción mensual a AWS por conectarte a un servidor/base de datos/servicio en donde se procesará la información que requieres, en vez de tener que realizar una inversión en ordenadores potentes y costosos.
