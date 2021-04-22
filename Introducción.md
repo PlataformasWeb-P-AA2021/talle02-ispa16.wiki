@@ -1,5 +1,5 @@
 # Tipos, características y productos de servicios en la nube que ofrecen las empresas: Amazon y Google
-<img src="https://blog.cobiscorp.com/hs-fs/hubfs/nube2.jpg?width=664&name=nube2.jpg">
+![](https://blog.cobiscorp.com/hs-fs/hubfs/nube2.jpg?width=664&name=nube2.jpg)
 ## ¿Qué son los servicios en la nube? 
 Los servicios en la nube son servicios que se utilizan a través de Internet. Es decir, no están físicamente instalados en tu ordenador. Se trata de un nuevo paradigma que surgió con el advenimiento de la World Wide Web.
 
